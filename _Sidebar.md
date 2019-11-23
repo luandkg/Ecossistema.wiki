@@ -1,1 +1,1 @@
-Conceito Geral
+[Conceito Geral](https://github.com/luandkg/Ecossistema/wiki)
