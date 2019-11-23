@@ -5,22 +5,6 @@
 
 ![Ecossistema - Simulação de Competição de Recursos](https://github.com/luandkg/Ecossistema/blob/master/assets/prints/current.png)
 
-## Requisitos
-
-
- - Configure o GOPATH para a pasta "Ecossistema"
-
- - Motor Gráfico SDL : https://github.com/veandco/go-sdl2 
-    - TERMINAL : apt install libsdl2{,-image,-mixer,-ttf,-gfx}-dev
-    - TERMINAL: go get -v github.com/veandco/go-sdl2/{sdl,img,mix,ttf}
- 
-## Packages
-
-    - BioXML
-    - Ecossistema
-    - Grafico
-    - Tabuleiro
-    - Utils
 
 ## Conceito Geral
 
@@ -60,17 +44,4 @@ A simulação também implementa funções de ciclo de vida, como nascimento, mo
             - Fonts
             - Organismos
        
-## Funções Futuras
 
-        - Relação entre organismos e FATORES ABIÓTICOS
-        - População
-        - Estruturação de dependência energética
-              - Energia
-              - Gás Oxigênio
-              - Gás Carbônico
-        - Plotagem Gráfica de Predatismo em Gráfico de Cruzamento Linear
-        
-### Gerando arquivo compilado
-
-    - go build main
-    - ./evolucao
