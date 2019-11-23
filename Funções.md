@@ -1,9 +1,4 @@
 
-## Conceito Geral
-
-Simulação de um ecossistema terrestre mostrando a interação de produtores e consumidores, entre si e com fatores abióticos, como chuva, vento, umidade e etc.
-A simulação também implementa funções de ciclo de vida, como nascimento, movimentação, alimentação, reprodução e morte.
-
 ## Funções Implementadas
 
      - Carregamento automático de espécies
