@@ -1,10 +1,3 @@
-# README
-
-## Projeto Ecossistema - Linguagens de Programação - 2019 / 02
-
-
-![Ecossistema - Simulação de Competição de Recursos](https://github.com/luandkg/Ecossistema/blob/master/assets/prints/current.png)
-
 
 ## Conceito Geral
 
