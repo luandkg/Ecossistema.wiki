@@ -1,14 +1,16 @@
 Go também possui funções como outras linguagem, as funções podem retornar valores únicos, múltiplos e até mesmo retornar outra função.
 
-`package main`
+```GO
+package main
 
-`import "fmt"`
+import "fmt"
 
-`func somar (a int ,b int) int{`
-    `return a + b`
-`}`
+func somar (a int ,b int) int{`
+    return a + b
+}
 
-`func main(){`
-    `res := somar(1, 2)`
-    `fmt.Println("1 + 2 = ", res)`
-`}`
+func main(){
+    res := somar(1, 2)`
+    fmt.Println("1 + 2 = ", res)
+}
+```
