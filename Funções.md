@@ -4,7 +4,7 @@
      - Carregamento automático de espécies
      - Geração randômica de organismos a partir das espécies
      - Mapeamento do espaço em Tabuleiro [50 x 50]
-     - Interface Gráfica SDL
+     - Interface Gráfica SDL 2.0 com Wrapper em GO
      - Interação de FATORES ABIÓTICOS
             - Tempo [ Ciclo - Dia e Noite ]
             - Vento
@@ -14,22 +14,21 @@
             - Nuvem
             - Luminosidade
             - Sensação Térmica
-            
+
       - Ciclo de vida
              - Nascimento
              - Movimentação
              - Alimentação
              - Reprodução
              - Morte
-                  
+
       - Interação entre Organismos
              - Predação
-             
+
       - Plotagem Gráfica de FATORES ABIÓTICOS
-      - Monitaração de Status
+      - Monitaramento de Status
       - Sistema de logs
       - Pasta de Recursos [ Assets ]
             - Fonts
             - Organismos
-       
-
+            - Prints
