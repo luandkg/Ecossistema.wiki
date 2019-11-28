@@ -19,10 +19,12 @@
              - Nascimento
              - Movimentação
              - Alimentação
+             - Caça
              - Reprodução
              - Morte
 
       - Interação entre Organismos
+             - Nível Trófico [ PRODUTOR, CONSUMIDOR PRIMÁRIO e CONSUMIDOR SECUNDÁRIO]
              - Predação
 
       - Plotagem Gráfica de FATORES ABIÓTICOS
