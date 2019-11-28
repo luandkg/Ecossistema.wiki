@@ -194,7 +194,7 @@ var x int = 5
 x := 5
 var x, y, z int = 1, 2, 3
 x, y, z := 1, 2, 3
-
+```
 
 
 **Bloco e escopo**
